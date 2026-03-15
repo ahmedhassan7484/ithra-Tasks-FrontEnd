@@ -1,0 +1,106 @@
+/* الخلفية العامة للصفحة لتحسين التباين */
+:host {
+    display: block;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+/* تصميم الكاريد الرئيسي */
+.card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    background: #ffffff;
+}
+
+/* تأثير التوهج الخفيف حول الكارد */
+.shadow-lg {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* الهيدر بتدرج ألوان احترافي */
+.card-header {
+    background: linear-gradient(135deg, #0d6efd 0%, #0046af 100%) !important;
+    border-bottom: none;
+}
+
+/* تحسين شكل حقول الإدخال */
+.form-control, .form-select {
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px 15px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.bg-light {
+    background-color: #f1f4f9 !important;
+}
+
+/* تأثير عند الوقوف أو الضغط على الحقل */
+.form-control:focus, .form-select:focus {
+    background-color: #ffffff !important;
+    border-color: #0d6efd;
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.1);
+    transform: translateY(-2px);
+}
+
+/* تحسين شكل الـ Input Group (علامة الدولار) */
+.input-group-text {
+    border: none;
+    border-radius: 12px 0 0 12px;
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+/* زر الحفظ الأساسي */
+.btn-primary {
+    background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+    border: none;
+    border-radius: 12px;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.3);
+}
+
+/* زر المسح */
+.btn-outline-secondary {
+    border: 2px solid #dee2e6;
+    border-radius: 12px;
+    color: #6c757d;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #f8f9fa;
+    color: #343a40;
+    border-color: #adb5bd;
+}
+
+/* تحسين شكل الخطأ */
+.invalid-feedback {
+    font-size: 0.85rem;
+    margin-right: 5px;
+    font-weight: 500;
+}
+
+/* أنيميشن بسيط عند ظهور الصفحة */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    animation: fadeInUp 0.6s ease-out;
+}

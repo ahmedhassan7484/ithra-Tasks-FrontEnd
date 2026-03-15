@@ -1,0 +1,69 @@
+<div class="container">
+
+  <h2 class="title">Products</h2>
+
+  <!-- Search Section -->
+
+  <div class="filters">
+
+    <input
+    type="text"
+    placeholder="Search product"
+    [(ngModel)]="search"
+    />
+
+    <input
+    type="text"
+    placeholder="Category"
+    [(ngModel)]="category"
+    />
+
+    <select [(ngModel)]="sortBy">
+
+      <option value="">Sort</option>
+      <option value="asc">asc</option>
+      <option value="desc">desc</option>
+
+    </select>
+
+    <button (click)="loadProducts()">Search</button>
+
+  </div>
+
+
+  <!-- Products Grid -->
+
+  <div class="grid">
+
+    <div class="card" *ngFor="let product of products">
+
+      <div class="image">
+        <img src="images/Testimage.png" />
+      </div>
+
+      <h3>{{product.name}}</h3>
+
+      <p class="price">{{product.price}} $</p>
+
+      <p class="category">{{product.category}}</p>
+
+      <!-- <button class="details" [routerLink]="['/product', product.id]">View Details</button> -->
+
+    </div>
+
+  </div>
+
+
+  <!-- Pagination -->
+
+  <div class="pagination">
+
+    <button (click)="prevPage()">Previous</button>
+
+    <span>Page {{page}}</span>
+
+    <button (click)="nextPage()">Next</button>
+
+  </div>
+
+</div>
